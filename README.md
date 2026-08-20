@@ -1,11 +1,11 @@
 # Rarible Clone — White-Label NFT Marketplace Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxnft.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/rarible-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/rarible-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/rarible-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/rarible-clone/#features)
 
-**MXNFT** is a production-ready, white-label Rarible clone: a complete NFT marketplace with lazy minting, multi-chain, and royalty engine — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Rarible clone: a complete NFT marketplace with lazy minting, multi-chain, and royalty engine — delivered with **100% source code ownership** in **6 working days**.
 
 > 🖼️ **See it running before you talk to anyone.** Live collector app, creator dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/rarible-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Collector App | [mas.mimeld.com](https://mas.mimeld.com) | Browse, mint, buy, sell, bid, track portfolio |
-| 🌐 Web Marketplace | [mxnft.mimeld.com](https://mxnft.mimeld.com) | Full marketplace in the browser |
+| 🌐 Web Marketplace | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full marketplace in the browser |
 | 🎨 Creator Dashboard | [Solution page → Demo](https://miracuves.com/rarible-clone#demo) | Collections, drops, royalties, analytics |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/rarible-clone#demo) | Users, collections, royalties, disputes |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$6,999**, transparent on the [solution page](https://miracuves.com/rarible-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$6,999**, transparent on the [solution page](https://miracuves.com/rarible-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom NFT marketplaces run $100k–$500k and 4–9 months. A proven white-label
 ## 📚 Resources
 
 - 📖 [Rarible Clone — Full Solution Page](https://miracuves.com/rarible-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an NFT Marketplace Cost in 2026?](https://miracuves.com/rarible-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Rarible Clone Script in 2026](https://miracuves.com/rarible-clone/blog/) features, pricing & launch guide
-- 🧠 [Lazy Minting: Why It Matters for NFT Marketplaces](https://miracuves.com/rarible-clone/blog/) gas savings, EIP standards
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/rarible-clone/facts/) every claim we make, verified
+- 💰 [How Much Does an NFT Marketplace Cost in 2026?](https://miracuves.com/rarible-clone#features) pricing breakdown & what's included
+- 📝 [Best Rarible Clone Script in 2026](https://miracuves.com/rarible-clone#features) features, pricing & launch guide
+- 🧠 [Lazy Minting: Why It Matters for NFT Marketplaces](https://miracuves.com/rarible-clone#features) gas savings, EIP standards
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/rarible-clone#faq) every claim we make, verified
+- 💻 [Rarible Clone — Technical Stack](https://miracuves.com/rarible-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Rarible Clone — How It Works / User Flow](https://miracuves.com/rarible-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom NFT marketplaces run $100k–$500k and 4–9 months. A proven white-label
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/rarible-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/rarible-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: rarible clone, rarible clone script, NFT marketplace, white label NFT, multi-chain, lazy minting, Flutter NFT app, Node.js NFT*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Rarible Clone
-{MX_NAME}         MXNFT
+{MX_NAME}         MXDemo
 {CATEGORY}        NFT Marketplace Platform
-{DEMO_WEB}        mxnft.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $6,999
 {SLUG}            rarible-clone
 {SOLUTION_URL}    https://miracuves.com/rarible-clone/
